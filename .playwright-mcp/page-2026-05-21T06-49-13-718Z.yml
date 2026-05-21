@@ -1,0 +1,337 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - heading "🤖 Agent Orchestration Dashboard" [level=1] [ref=e4]
+    - generic [ref=e5]:
+      - generic [ref=e6]: "Running: 4"
+      - generic [ref=e7]: "Error: 1"
+      - generic [ref=e8]: "Done: 1"
+  - main [ref=e9]:
+    - generic [ref=e10]:
+      - heading "🧑‍💼 에이전트" [level=2] [ref=e11]
+      - generic [ref=e12]:
+        - generic [ref=e271] [cursor=pointer]:
+          - generic [ref=e272]: running
+          - generic [ref=e273]: 오케스트레이터
+          - generic [ref=e274]: 전체 흐름 조정, 작업 분배, 상태 통합
+          - generic [ref=e275]: "마지막 실행: 2026. 5. 21. 오후 3:49:12"
+        - generic [ref=e276] [cursor=pointer]:
+          - generic [ref=e277]: running
+          - generic [ref=e278]: 기획/PM 에이전트
+          - generic [ref=e279]: 요구사항 정리, 작업을 작은 단위로 쪼갠다
+          - generic [ref=e280]: "마지막 실행: 2026. 5. 21. 오후 3:48:53"
+        - generic [ref=e281] [cursor=pointer]:
+          - generic [ref=e282]: idle
+          - generic [ref=e283]: UI/UX 디자이너
+          - generic [ref=e284]: 대시보드 정보 구조와 화면 흐름을 설계한다
+          - generic [ref=e285]: "마지막 실행: 2026. 5. 21. 오후 3:38:42"
+        - generic [ref=e286] [cursor=pointer]:
+          - generic [ref=e287]: running
+          - generic [ref=e288]: 프론트엔드 개발자
+          - generic [ref=e289]: 오케스트레이션 대시보드 UI를 구현한다
+          - generic [ref=e290]: "마지막 실행: 2026. 5. 21. 오후 3:48:12"
+        - generic [ref=e291] [cursor=pointer]:
+          - generic [ref=e292]: idle
+          - generic [ref=e293]: 백엔드 개발자
+          - generic [ref=e294]: 작업 배분, 상태 저장, 이벤트 처리, API 담당
+          - generic [ref=e295]: "마지막 실행: 2026. 5. 21. 오후 3:33:42"
+        - generic [ref=e296] [cursor=pointer]:
+          - generic [ref=e297]: idle
+          - generic [ref=e298]: 리뷰/검수 에이전트
+          - generic [ref=e299]: 다른 에이전트 결과를 비판적으로 검토한다
+          - generic [ref=e300]: "마지막 실행: 2026. 5. 21. 오후 3:28:42"
+        - generic [ref=e301] [cursor=pointer]:
+          - generic [ref=e302]: error
+          - generic [ref=e303]: QA/테스트 에이전트
+          - generic [ref=e304]: 대시보드와 워크플로우 품질을 검증한다
+          - generic [ref=e305]: "마지막 실행: 2026. 5. 21. 오후 3:47:57"
+        - generic [ref=e306] [cursor=pointer]:
+          - generic [ref=e307]: done
+          - generic [ref=e308]: DevOps/관측성 에이전트
+          - generic [ref=e309]: 배포, 모니터링, 로그, 알림을 관리한다
+          - generic [ref=e310]: "마지막 실행: 2026. 5. 21. 오후 3:45:42"
+        - generic [ref=e311] [cursor=pointer]:
+          - generic [ref=e312]: running
+          - generic [ref=e313]: 감사/추적 에이전트
+          - generic [ref=e314]: 에이전트 행동과 산출물을 기록해 재현성 보장
+          - generic [ref=e315]: "마지막 실행: 2026. 5. 21. 오후 3:48:22"
+    - generic [ref=e58]:
+      - generic [ref=e59]:
+        - heading "📋 작업 목록" [level=2] [ref=e60]
+        - combobox [ref=e61] [cursor=pointer]:
+          - option "전체" [selected]
+          - option "Pending"
+          - option "In Progress"
+          - option "Done"
+          - option "Failed"
+      - table [ref=e63]:
+        - rowgroup [ref=e64]:
+          - row "ID 요약 상태 담당 에이전트 생성 시각" [ref=e65]:
+            - columnheader "ID" [ref=e66]
+            - columnheader "요약" [ref=e67]
+            - columnheader "상태" [ref=e68]
+            - columnheader "담당 에이전트" [ref=e69]
+            - columnheader "생성 시각" [ref=e70]
+        - rowgroup [ref=e71]:
+          - row "TASK-001 에이전트 카드 UI 설계 및 상태 배지 구현 done 프론트엔드 개발자 2026. 5. 21. 오후 2:48:42" [ref=e72]:
+            - cell "TASK-001" [ref=e73]
+            - cell "에이전트 카드 UI 설계 및 상태 배지 구현" [ref=e74]:
+              - generic "에이전트 카드 UI 설계 및 상태 배지 구현" [ref=e75]
+            - cell "done" [ref=e76]:
+              - combobox [ref=e77] [cursor=pointer]:
+                - option "pending"
+                - option "in-progress"
+                - option "done" [selected]
+                - option "failed"
+            - cell "프론트엔드 개발자" [ref=e78]
+            - cell "2026. 5. 21. 오후 2:48:42" [ref=e79]
+          - row "TASK-002 작업 큐 API 명세서 초안 작성 done 기획/PM 에이전트 2026. 5. 21. 오후 2:58:42" [ref=e80]:
+            - cell "TASK-002" [ref=e81]
+            - cell "작업 큐 API 명세서 초안 작성" [ref=e82]:
+              - generic "작업 큐 API 명세서 초안 작성" [ref=e83]
+            - cell "done" [ref=e84]:
+              - combobox [ref=e85] [cursor=pointer]:
+                - option "pending"
+                - option "in-progress"
+                - option "done" [selected]
+                - option "failed"
+            - cell "기획/PM 에이전트" [ref=e86]
+            - cell "2026. 5. 21. 오후 2:58:42" [ref=e87]
+          - row "TASK-003 로그 스트림 렌더링 함수 구현 in-progress 프론트엔드 개발자 2026. 5. 21. 오후 3:18:42" [ref=e88]:
+            - cell "TASK-003" [ref=e89]
+            - cell "로그 스트림 렌더링 함수 구현" [ref=e90]:
+              - generic "로그 스트림 렌더링 함수 구현" [ref=e91]
+            - cell "in-progress" [ref=e92]:
+              - combobox [ref=e93] [cursor=pointer]:
+                - option "pending"
+                - option "in-progress" [selected]
+                - option "done"
+                - option "failed"
+            - cell "프론트엔드 개발자" [ref=e94]
+            - cell "2026. 5. 21. 오후 3:18:42" [ref=e95]
+          - row "TASK-004 localStorage 저장/복원 로직 검증 in-progress QA/테스트 에이전트 2026. 5. 21. 오후 3:33:42" [ref=e96]:
+            - cell "TASK-004" [ref=e97]
+            - cell "localStorage 저장/복원 로직 검증" [ref=e98]:
+              - generic "localStorage 저장/복원 로직 검증" [ref=e99]
+            - cell "in-progress" [ref=e100]:
+              - combobox [ref=e101] [cursor=pointer]:
+                - option "pending"
+                - option "in-progress" [selected]
+                - option "done"
+                - option "failed"
+            - cell "QA/테스트 에이전트" [ref=e102]
+            - cell "2026. 5. 21. 오후 3:33:42" [ref=e103]
+          - row "TASK-005 반응형 CSS 그리드 레이아웃 작성 pending UI/UX 디자이너 2026. 5. 21. 오후 3:38:42" [ref=e104]:
+            - cell "TASK-005" [ref=e105]
+            - cell "반응형 CSS 그리드 레이아웃 작성" [ref=e106]:
+              - generic "반응형 CSS 그리드 레이아웃 작성" [ref=e107]
+            - cell "pending" [ref=e108]:
+              - combobox [ref=e109] [cursor=pointer]:
+                - option "pending" [selected]
+                - option "in-progress"
+                - option "done"
+                - option "failed"
+            - cell "UI/UX 디자이너" [ref=e110]
+            - cell "2026. 5. 21. 오후 3:38:42" [ref=e111]
+          - row "TASK-006 감사 로그 포맷 정의 및 타임라인 뷰 설계 failed 감사/추적 에이전트 2026. 5. 21. 오후 3:43:42" [ref=e112]:
+            - cell "TASK-006" [ref=e113]
+            - cell "감사 로그 포맷 정의 및 타임라인 뷰 설계" [ref=e114]:
+              - generic "감사 로그 포맷 정의 및 타임라인 뷰 설계" [ref=e115]
+            - cell "failed" [ref=e116]:
+              - combobox [ref=e117] [cursor=pointer]:
+                - option "pending"
+                - option "in-progress"
+                - option "done"
+                - option "failed" [selected]
+            - cell "감사/추적 에이전트" [ref=e118]
+            - cell "2026. 5. 21. 오후 3:43:42" [ref=e119]
+    - generic [ref=e120]:
+      - heading "📝 로그 / 메모" [level=2] [ref=e121]
+      - generic [ref=e122]:
+        - generic [ref=e316]:
+          - generic [ref=e317]: ⚙️
+          - generic [ref=e318]:
+            - generic [ref=e319]:
+              - generic [ref=e320]: 2026. 5. 21. 오후 3:49:12
+              - generic [ref=e321]: 오케스트레이터
+              - generic [ref=e322]: info
+            - generic [ref=e323]: 에이전트 "오케스트레이터" 상태 변경 → running
+        - generic [ref=e324]:
+          - generic [ref=e325]: ⚙️
+          - generic [ref=e326]:
+            - generic [ref=e327]:
+              - generic [ref=e328]: 2026. 5. 21. 오후 3:48:54
+              - generic [ref=e329]: 오케스트레이터
+              - generic [ref=e330]: info
+            - generic [ref=e331]: 에이전트 "오케스트레이터" 상태 변경 → idle
+        - generic [ref=e332]:
+          - generic [ref=e333]: ⚙️
+          - generic [ref=e334]:
+            - generic [ref=e335]:
+              - generic [ref=e336]: 2026. 5. 21. 오후 3:48:53
+              - generic [ref=e337]: 기획/PM 에이전트
+              - generic [ref=e338]: info
+            - generic [ref=e339]: 에이전트 "기획/PM 에이전트" 상태 변경 → running
+        - generic [ref=e340]:
+          - generic [ref=e341]: ⚙️
+          - generic [ref=e342]:
+            - generic [ref=e343]:
+              - generic [ref=e344]: 2026. 5. 21. 오후 3:48:52
+              - generic [ref=e345]: 기획/PM 에이전트
+              - generic [ref=e346]: info
+            - generic [ref=e347]: 에이전트 "기획/PM 에이전트" 상태 변경 → idle
+        - generic [ref=e348]:
+          - generic [ref=e349]: ⚙️
+          - generic [ref=e350]:
+            - generic [ref=e351]:
+              - generic [ref=e352]: 2026. 5. 21. 오후 3:48:52
+              - generic [ref=e353]: 오케스트레이터
+              - generic [ref=e354]: info
+            - generic [ref=e355]: 에이전트 "오케스트레이터" 상태 변경 → done
+        - generic [ref=e356]:
+          - generic [ref=e357]: ⚙️
+          - generic [ref=e358]:
+            - generic [ref=e359]:
+              - generic [ref=e360]: 2026. 5. 21. 오후 3:48:32
+              - generic [ref=e361]: info
+            - generic [ref=e362]: 대시보드 초기화 완료
+        - generic [ref=e363]:
+          - generic [ref=e364]: 🤖
+          - generic [ref=e365]:
+            - generic [ref=e366]:
+              - generic [ref=e367]: 2026. 5. 21. 오후 3:48:17
+              - generic [ref=e368]: 오케스트레이터
+              - generic [ref=e369]: info
+            - generic [ref=e370]: TASK-003 실행 명령 전달 → 프론트엔드 에이전트
+        - generic [ref=e371]:
+          - generic [ref=e372]: 🤖
+          - generic [ref=e373]:
+            - generic [ref=e374]:
+              - generic [ref=e375]: 2026. 5. 21. 오후 3:48:02
+              - generic [ref=e376]: QA/테스트 에이전트
+              - generic [ref=e377]: error
+            - generic [ref=e378]: "TASK-004: JSON.parse 오류 발생 — localStorage 데이터 손상 의심"
+        - generic [ref=e379]:
+          - generic [ref=e380]: 🤖
+          - generic [ref=e381]:
+            - generic [ref=e382]:
+              - generic [ref=e383]: 2026. 5. 21. 오후 3:47:47
+              - generic [ref=e384]: 프론트엔드 개발자
+              - generic [ref=e385]: info
+            - generic [ref=e386]: renderLogs() 함수 초안 작성 완료
+        - generic [ref=e387]:
+          - generic [ref=e388]: ⚙️
+          - generic [ref=e389]:
+            - generic [ref=e390]:
+              - generic [ref=e391]: 2026. 5. 21. 오후 3:47:32
+              - generic [ref=e392]: warn
+            - generic [ref=e393]: 에이전트 QA 상태가 error로 전환됨
+        - generic [ref=e394]:
+          - generic [ref=e395]: 🤖
+          - generic [ref=e396]:
+            - generic [ref=e397]:
+              - generic [ref=e398]: 2026. 5. 21. 오후 3:46:42
+              - generic [ref=e399]: 감사/추적 에이전트
+              - generic [ref=e400]: info
+            - generic [ref=e401]: "TASK-002 완료 이벤트 기록됨 (추적 ID: TRK-20260521-002)"
+        - generic [ref=e402]:
+          - generic [ref=e403]: 🤖
+          - generic [ref=e404]:
+            - generic [ref=e405]:
+              - generic [ref=e406]: 2026. 5. 21. 오후 3:45:42
+              - generic [ref=e407]: DevOps/관측성 에이전트
+              - generic [ref=e408]: info
+            - generic [ref=e409]: 배포 파이프라인 완료 — 스테이징 환경 정상
+        - generic [ref=e410]:
+          - generic [ref=e411]: ⚙️
+          - generic [ref=e412]:
+            - generic [ref=e413]:
+              - generic [ref=e414]: 2026. 5. 21. 오후 3:44:42
+              - generic [ref=e415]: info
+            - generic [ref=e416]: 작업 큐 상태 동기화 완료 (6개 작업)
+        - generic [ref=e417]:
+          - generic [ref=e418]: 🤖
+          - generic [ref=e419]:
+            - generic [ref=e420]:
+              - generic [ref=e421]: 2026. 5. 21. 오후 3:43:42
+              - generic [ref=e422]: 기획/PM 에이전트
+              - generic [ref=e423]: info
+            - generic [ref=e424]: TASK-001 수용 기준 검토 완료 — 승인
+        - generic [ref=e425]:
+          - generic [ref=e426]: ⚙️
+          - generic [ref=e427]:
+            - generic [ref=e428]:
+              - generic [ref=e429]: 2026. 5. 21. 오후 3:42:42
+              - generic [ref=e430]: info
+            - generic [ref=e431]: 시스템 시작됨
+      - generic [ref=e199]:
+        - textbox "메모를 입력하세요... (Ctrl+Enter로 제출)" [ref=e200]
+        - button "추가" [ref=e201] [cursor=pointer]
+  - contentinfo [ref=e202]:
+    - generic [ref=e203]:
+      - heading "🧠 모델 사용 전략 체크리스트" [level=2] [ref=e204]
+      - generic [ref=e205]:
+        - generic [ref=e206] [cursor=pointer]:
+          - checkbox "claude 긴 문서 요약 및 구조화 문맥 이해가 중요한 분석·정리·설계 작업에 사용 planning analysis long-context" [checked] [ref=e207]
+          - generic [ref=e208]:
+            - generic [ref=e209]: claude
+            - generic [ref=e210]: 긴 문서 요약 및 구조화
+            - generic [ref=e211]: 문맥 이해가 중요한 분석·정리·설계 작업에 사용
+            - generic [ref=e212]:
+              - generic [ref=e213]: planning
+              - generic [ref=e214]: analysis
+              - generic [ref=e215]: long-context
+        - generic [ref=e216] [cursor=pointer]:
+          - checkbox "claude 에이전트 역할 설계 복잡한 오케스트레이션 로직과 역할 분리 설계 architecture orchestration" [checked] [ref=e217]
+          - generic [ref=e218]:
+            - generic [ref=e219]: claude
+            - generic [ref=e220]: 에이전트 역할 설계
+            - generic [ref=e221]: 복잡한 오케스트레이션 로직과 역할 분리 설계
+            - generic [ref=e222]:
+              - generic [ref=e223]: architecture
+              - generic [ref=e224]: orchestration
+        - generic [ref=e225] [cursor=pointer]:
+          - checkbox "gpt-4o 코드 생성 및 리팩토링 함수·클래스·모듈 단위 코드 생성 및 개선 coding generation" [ref=e226]
+          - generic [ref=e227]:
+            - generic [ref=e228]: gpt-4o
+            - generic [ref=e229]: 코드 생성 및 리팩토링
+            - generic [ref=e230]: 함수·클래스·모듈 단위 코드 생성 및 개선
+            - generic [ref=e231]:
+              - generic [ref=e232]: coding
+              - generic [ref=e233]: generation
+        - generic [ref=e234] [cursor=pointer]:
+          - checkbox "gpt-4o API 명세서 초안 작성 REST/GraphQL 엔드포인트 설계 및 OpenAPI 스펙 생성 api documentation" [checked] [ref=e235]
+          - generic [ref=e236]:
+            - generic [ref=e237]: gpt-4o
+            - generic [ref=e238]: API 명세서 초안 작성
+            - generic [ref=e239]: REST/GraphQL 엔드포인트 설계 및 OpenAPI 스펙 생성
+            - generic [ref=e240]:
+              - generic [ref=e241]: api
+              - generic [ref=e242]: documentation
+        - generic [ref=e243] [cursor=pointer]:
+          - checkbox "gemini 멀티모달 분석 이미지·다이어그램 포함 문서 분석 및 UI 스크린샷 리뷰 vision multimodal" [ref=e244]
+          - generic [ref=e245]:
+            - generic [ref=e246]: gemini
+            - generic [ref=e247]: 멀티모달 분석
+            - generic [ref=e248]: 이미지·다이어그램 포함 문서 분석 및 UI 스크린샷 리뷰
+            - generic [ref=e249]:
+              - generic [ref=e250]: vision
+              - generic [ref=e251]: multimodal
+        - generic [ref=e252] [cursor=pointer]:
+          - checkbox "gemini 대규모 컨텍스트 처리 1M 토큰 이상의 코드베이스 전체 분석에 사용 long-context search" [ref=e253]
+          - generic [ref=e254]:
+            - generic [ref=e255]: gemini
+            - generic [ref=e256]: 대규모 컨텍스트 처리
+            - generic [ref=e257]: 1M 토큰 이상의 코드베이스 전체 분석에 사용
+            - generic [ref=e258]:
+              - generic [ref=e259]: long-context
+              - generic [ref=e260]: search
+        - generic [ref=e261] [cursor=pointer]:
+          - checkbox "other 소형 분류/라우팅 작업 단순 분기·라우팅·템플릿 채우기는 소형 모델(3B~7B) 활용 routing classification small-model" [checked] [ref=e262]
+          - generic [ref=e263]:
+            - generic [ref=e264]: other
+            - generic [ref=e265]: 소형 분류/라우팅 작업
+            - generic [ref=e266]: 단순 분기·라우팅·템플릿 채우기는 소형 모델(3B~7B) 활용
+            - generic [ref=e267]:
+              - generic [ref=e268]: routing
+              - generic [ref=e269]: classification
+              - generic [ref=e270]: small-model

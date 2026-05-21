@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agent Orchestration Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="dashboard-header">
+    <div class="header-left">
+      <h1>🤖 Agent Orchestration Dashboard</h1>
+    </div>
+    <div class="header-right" id="stats">
+      <span class="stat-badge stat-running" id="stat-running">Running: 0</span>
+      <span class="stat-badge stat-error" id="stat-error">Error: 0</span>
+      <span class="stat-badge stat-done" id="stat-done">Done: 0</span>
+    </div>
+  </header>
+
+  <main class="grid-layout">
+
+    <!-- 에이전트 카드 패널 -->
+    <section id="agents-panel" class="panel">
+      <h2>🧑‍💼 에이전트</h2>
+      <div class="panel-content" id="agents-list">
+        <div class="empty-state">에이전트가 없습니다.</div>
+      </div>
+    </section>
+
+    <!-- 작업 상태 목록 패널 -->
+    <section id="tasks-panel" class="panel">
+      <div class="panel-header">
+        <h2>📋 작업 목록</h2>
+        <select id="task-filter" class="filter-select">
+          <option value="all">전체</option>
+          <option value="pending">Pending</option>
+          <option value="in-progress">In Progress</option>
+          <option value="done">Done</option>
+          <option value="failed">Failed</option>
+        </select>
+      </div>
+      <div class="panel-content" id="tasks-list">
+        <div class="empty-state">작업이 없습니다.</div>
+      </div>
+    </section>
+
+    <!-- 로그/메모 패널 -->
+    <section id="logs-panel" class="panel">
+      <h2>📝 로그 / 메모</h2>
+      <div class="log-stream panel-content" id="logs-stream">
+        <div class="empty-state">로그가 없습니다.</div>
+      </div>
+      <div class="memo-form">
+        <textarea id="memo-input" placeholder="메모를 입력하세요... (Ctrl+Enter로 제출)" rows="3"></textarea>
+        <button id="memo-submit" type="button">추가</button>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="dashboard-footer">
+    <section id="checklist-panel" class="panel">
+      <h2>🧠 모델 사용 전략 체크리스트</h2>
+      <div class="panel-content checklist-grid" id="checklist-list">
+        <div class="empty-state">체크리스트가 없습니다.</div>
+      </div>
+    </section>
+  </footer>
+
+  <script src="app.js" defer></script>
+
+</body>
+</html>
